@@ -11,13 +11,13 @@ def test_pu_001_creacion_exitosa_de_usuario(
 ) -> None:
     response = create_user(
         nombre="Pablo Garces",
-        email="pablo@eam.edu.co",
+        email="ana@example.com",
     )
 
     assert response.status_code == 201
     data = response.json()
     assert data["id"] is not None
-    assert data["email"] == "pablo@eam.edu.co"
+    assert data["email"] == "ana@example.com"
     assert data["rol"] == ROLE_OPERADOR
     assert "password" not in data
     assert "hashed_password" not in data
