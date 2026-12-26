@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 venv/
 .env
-inventory.db
+*.db
 .pytest_cache/
 .coverage
 coverage.xml
@@ -12,3 +12,4 @@ htmlcov/
 .vscode/
 dist/
 build/
+.DS_Store
